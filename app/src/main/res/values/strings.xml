@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Phone Control</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="ip_address">IP Address</string>
+    <string name="port">Port</string>
+    <string name="mouse_control">Mouse Control</string>
+    <string name="keyboard_control">Keyboard Control</string>
+    <string name="left_click">Left Click</string>
+    <string name="right_click">Right Click</string>
+    <string name="scroll_up">Scroll Up</string>
+    <string name="scroll_down">Scroll Down</string>
+    <string name="send_text">Send Text</string>
+    <string name="enter">Enter</string>
+    <string name="space">Space</string>
+    <string name="backspace">Backspace</string>
+    <string name="tab">Tab</string>
+    <string name="escape">Escape</string>
+    <string name="connected">Connected</string>
+    <string name="disconnected">Disconnected</string>
+    <string name="connection_failed">Connection Failed</string>
+    <string name="enter_ip_address">Enter IP Address</string>
+    <string name="enter_port">Enter Port</string>
+    <string name="invalid_ip">Invalid IP Address</string>
+    <string name="invalid_port">Invalid Port</string>
+</resources>
+
+
+
